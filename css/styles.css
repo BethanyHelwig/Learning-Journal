@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Source Sans 3", sans-serif;
+}
+
+p {
+    padding: 0;
+    margin: 0;
+}
+
+/* --- TYPOGRAPHY --- */
+
+h1 {
+    margin: 0;
+}
+
+nav h1 {
+    font-family: "Roboto", sans-serif;
+    font-size: 0.81rem;
+}
+
+nav a {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #090909;
+    font-weight: 600;
+}
+
+/* --- LAYOUT --- */
+
+nav {
+    display: flex;
+    align-items: center;
+    padding: 1em 1.25em;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.25em;
+    margin: auto 0 auto auto;
+}
+
+#hero-container {
+    border: 1px solid red;
+    background-image: url("images/blog-hero-img.png");
+    background-size: cover;
+    height: 200px;
+}
+
+/* --- IMAGES --- */
+
+#logo-img {
+    width: 34px;
+    height: 34px;
+    margin-right: 0.5em;
+}
