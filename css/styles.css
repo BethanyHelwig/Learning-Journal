@@ -39,13 +39,28 @@ p {
     font-size: 2rem;
 }
 
+#hero-container a {
+    color: white;
+}
+
+#hero-container a:hover {
+    color: rgb(190, 221, 255);
+}
+
 .date {
     text-transform: uppercase;
     font-size: 0.75rem;
     font-weight: 400;
 }
 
+a {
+    text-decoration: none;
+    color: black;
+}
 
+a:hover {
+    color: rgb(40, 89, 145);
+}
 
 /* --- LAYOUT --- */
 
@@ -79,12 +94,19 @@ nav ul {
 }
 
 #blog-posts {
+    display: grid;
     grid-template-columns: 1fr;
-    gap: 1em;
+    gap: 0.5em;
 }
 
 .blog-post-summary {
     padding: 1em;
+}
+
+.blog-post-summary:hover,
+.blog-post-summary:focus
+.blog-post-summary:active {
+    background-color: #f0f0f0;
 }
 
 footer {
@@ -96,6 +118,41 @@ footer {
     padding: 1rem 0;
 }
 
+/* --- BLOG POST, ABOUT ME PAGES --- */
+
+#main-post,
+#about-me {
+    padding: 1.1em;
+}
+
+#about-me h1 {
+    margin-bottom: 1em;
+}
+
+#main-post h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+#main-post h3,
+#about-me h3 {
+    font-size: 1rem;
+}
+
+#main-post p,
+#about-me p {
+    line-height: 1.35rem;
+    margin-bottom: 1.25rem;
+
+}
+
+.sub-heading {
+    font-size: 1rem;
+    font-weight: 700;
+    text-align: center;
+}
+
 /* --- IMAGES --- */
 
 #logo-img {
@@ -104,8 +161,75 @@ footer {
     margin-right: 0.5em;
 }
 
+.img-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+    margin-bottom: 0.5em;
+}
+
 .blog-summary-img {
     width: 100%;
+    height: 100%;
+    object-fit: cover;
     border-radius: 5px;
-    margin-bottom: 0.5em;
+}
+
+#profile-img {
+    width: 182px;
+    border-radius: 50%;
+    margin-bottom: 1.5em;
+}
+
+/* --- MEDIA QUERIES --- */
+
+@media (min-width: 550px){
+
+    #blog-posts {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+        gap: 0.5em;
+        padding: 1em;
+    }
+
+    .blog-post-summary {
+        padding: 0.5em;
+        border-radius: 5px;
+    }
+
+    #hero-container {
+        min-height: 400px;
+        background-position: 0 80%;
+        padding: 3em;
+    }
+
+    #hero-container p,
+    #hero-container h2 {
+        max-width: 600px;
+    }
+
+    #hero-container h2 {
+        font-size: 2.5rem;
+    }
+
+    nav {
+        padding: 1.5em 2.5em;
+    }
+
+    nav h1 {
+        font-size: 1.25rem;
+    }
+
+    nav a {
+        font-size: 1rem;
+    }
+
+    #hero-container .date {
+        font-size: 1rem;
+    }
+
+    .date {
+        font-size: 0.875rem;
+    }
 }
