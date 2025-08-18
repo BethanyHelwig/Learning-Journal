@@ -4,11 +4,6 @@ body {
     font-family: "Source Sans 3", sans-serif;
 }
 
-p {
-    padding: 0;
-    margin: 0;
-}
-
 /* --- TYPOGRAPHY --- */
 
 h1 {
@@ -28,6 +23,30 @@ nav a {
     font-weight: 600;
 }
 
+h2 {
+    font-size: 1.5rem;
+    margin: 0.25em 0;
+}
+
+p {
+    padding: 0;
+    margin: 0;
+    font-weight: 200;
+    line-height: 1.5rem;
+}
+
+#hero-container h2 {
+    font-size: 2rem;
+}
+
+.date {
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    font-weight: 400;
+}
+
+
+
 /* --- LAYOUT --- */
 
 nav {
@@ -39,15 +58,42 @@ nav {
 nav ul {
     list-style: none;
     display: flex;
-    gap: 1.25em;
+    gap: 1.5em;
     margin: auto 0 auto auto;
 }
 
 #hero-container {
-    border: 1px solid red;
-    background-image: url("images/blog-hero-img.png");
+    background-color: rgba(0,0,0,0.25);
+    background-blend-mode: multiply;
+    background-image: url("../images/blog-hero-img.png");
     background-size: cover;
-    height: 200px;
+    background-position: bottom;
+    min-height: 250px;
+    padding: 1em;
+    display:flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    color: white;
+    text-shadow: 2px 0 5px rgb(34, 34, 34);
+    margin-bottom: 1em;
+}
+
+#blog-posts {
+    grid-template-columns: 1fr;
+    gap: 1em;
+}
+
+.blog-post-summary {
+    padding: 1em;
+}
+
+footer {
+    background-color: #202020;
+    color: white;
+    text-align: center;
+    font-size: 0.75rem;
+    line-height: 1rem;
+    padding: 1rem 0;
 }
 
 /* --- IMAGES --- */
@@ -56,4 +102,10 @@ nav ul {
     width: 34px;
     height: 34px;
     margin-right: 0.5em;
+}
+
+.blog-summary-img {
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 0.5em;
 }
