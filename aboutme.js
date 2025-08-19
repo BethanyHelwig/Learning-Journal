@@ -12,7 +12,7 @@ document.addEventListener('click', function(e) {
 function renderRecentPosts(container){
     let morePosts = blogData.slice(0, 3)
 
-    let postsString = '<h3 class="sub-heading">Recent Posts</h3>'
+    let postsString = ''
 
     morePosts.forEach((post) => {
         const { date, title, image, content, uuid } = post

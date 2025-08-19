@@ -20,8 +20,8 @@ function renderPost(){
     let contentString = content.join(' ')
 
     mainPost.innerHTML = `
-        <div class="img-container">
-            <img class="blog-summary-img" src="${image}">
+        <div class="blog-main-img-container">
+            <img class="blog-main-img" src="${image}">
         </div>
         <p class="date">${date}</p>
         <h2>${title}</h2>
@@ -33,7 +33,7 @@ function renderPost(){
 export function renderRecentPosts(container){
     let morePosts = blogData.filter((postObj) => postObj.uuid !== postId).slice(0, 3)
 
-    let postsString = '<h3 class="sub-heading">Recent Posts</h3>'
+    let postsString = ''
 
     morePosts.forEach((post) => {
         const { date, title, image, content, uuid } = post
